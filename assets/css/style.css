@@ -326,7 +326,7 @@ header {
     .cont {
         display: flex;
         justify-content: space-between;
-        gap: 31px;
+        gap: 25px;
         flex-wrap: wrap;
 
         .card {
@@ -560,10 +560,14 @@ header {
         margin: 64px 20px;
 
         .container {
+            justify-content: center;
+
             .card {
-                width: 320px;
-                height: 380px;
+                width: 100%;
+                height: 100%;
+
             }
+
             .detail-tren {
 
                 .price {
@@ -586,7 +590,7 @@ header {
     }
 
     .deals {
-        margin: 64px 20px;
+        margin: 64px 12px;
 
         .filter {
             div {
@@ -597,10 +601,17 @@ header {
         }
 
         .cont {
+            height: 100%;
+            gap: 10px;
+            justify-content: center;
 
             .card {
-                height: 235px;
                 padding-bottom: 12px;
+                height: 250px;
+
+                img {
+                    height: 250px;
+                }
             }
         }
 
